@@ -1,0 +1,51 @@
+/* AÇIKLAMA SATIRI 
+
+*/
+/*  sınıf belirtmek için .  kullanılır */
+/* ıd için diyez kullanılır  */
+h1 {
+    color:red;
+    font-size: 30px;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none; 
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block; 
+    margin-right: 20px;    
+}
+h2 {
+    text-align: center;
+    color: cornflowerblue;
+}
+h1,h2,h3,h4 {
+    text-align: center;
+}
+ul li {
+   list-style-position: inside;
+    unicode-bidi: isolate;
+               
+    display:list-item;
+    text-align: center;
+
+}
+img{
+    
+    width: 200px;        
+    height: 200px;       
+    object-fit: cover;  
+    display: block;
+    margin: 0 auto;      
+
+}
+.product{
+    text-align: center;
+}
+
+body {
+    background-color: rgb(183, 164, 217);
+}
